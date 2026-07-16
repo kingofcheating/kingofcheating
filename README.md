@@ -1,7 +1,7 @@
-<h1 align="center">Hey, I'm ezware 👋</h1>
+<h1 align="center">hey, i'm ezware 👋</h1>
 
 <p align="center">
-  <strong>Developer building polished Windows tools, reliable update systems, and modern C++ interfaces.</strong>
+  i like building windows stuff, messing with c++, and making interfaces that don't feel clunky.
 </p>
 
 <p align="center">
@@ -13,39 +13,38 @@
 
 ---
 
-### What I work on
+### stuff i'm into
 
-- Native **C++** applications for Windows
-- Responsive interfaces with **Dear ImGui** and **DirectX 11**
-- Update delivery, release automation, and file verification
-- Reliable configuration systems and backward compatibility
-- Performance, input handling, and real-time rendering
+- native c++ apps
+- windows tools
+- dear imgui and directx 11
+- smooth interfaces and real-time rendering
+- update systems that just work
+- fixing weird bugs at unreasonable hours
 
-### Current project
+### what i'm working on
 
 <a href="https://github.com/kingofcheating/ezware-updates">
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=kingofcheating&repo=ezware-updates&theme=transparent&title_color=8b7cff&text_color=b7b5c9&icon_color=7c6cff&border_color=2f3045&bg_color=0d0e18" alt="ezware-updates repository">
 </a>
 
-**ezware** is where I publish official downloads, release notes, version history, and verified updates for my current Windows project.
+right now i'm mostly working on **ezware** — this is where i keep the downloads, updates, and release notes.
 
 <p>
   <a href="https://github.com/kingofcheating/ezware-updates/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/kingofcheating/ezware-updates?style=flat-square&color=7c6cff&label=latest"></a>
   <a href="https://github.com/kingofcheating/ezware-updates/releases"><img alt="Downloads" src="https://img.shields.io/github/downloads/kingofcheating/ezware-updates/total?style=flat-square&color=7c6cff"></a>
 </p>
 
-### Principles
-
 ```text
-Build carefully. Ship clearly. Verify everything.
+build stuff. break stuff. fix it. repeat.
 ```
 
 ---
 
 <p align="center">
-  <a href="https://github.com/kingofcheating/ezware-updates">Project</a>
+  <a href="https://github.com/kingofcheating/ezware-updates">project</a>
   ·
-  <a href="https://github.com/kingofcheating/ezware-updates/releases/latest">Latest release</a>
+  <a href="https://github.com/kingofcheating/ezware-updates/releases/latest">latest release</a>
   ·
-  <a href="https://github.com/kingofcheating?tab=repositories">Repositories</a>
+  <a href="https://github.com/kingofcheating?tab=repositories">repos</a>
 </p>
